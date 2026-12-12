@@ -66,7 +66,8 @@ h3{font-size:22px;line-height:1.25;margin:6px 0 10px}
 .cash b{font-family:Unbounded;font-size:22px;display:block}
 
 /* ROUTE */
-.route-map{width:100%;height:auto;margin:0 0 26px}
+.route-map{width:100%;height:auto;margin:0 0 26px}.mapwrap{overflow-x:auto;scrollbar-width:none;margin:0 -5%;padding:0 5%}.mapwrap::-webkit-scrollbar{display:none}
+.chapter .kicker{display:inline-block;background:#0c0d10b3;padding:5px 12px;border-radius:999px}
 .sumline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;font-size:19px;padding:20px 28px;background:var(--card);border-radius:20px;border:1px solid var(--line)}
 .sumline b{font-family:Unbounded;font-size:26px}
 .ticket{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;margin:20px 0;position:relative;overflow:hidden}
@@ -142,7 +143,7 @@ h3{font-size:22px;line-height:1.25;margin:6px 0 10px}
 /* PREP */
 .prep{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .prep label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer}
-.prep input{width:20px;height:20px;margin-top:2px;accent-color:var(--teal)}
+.prep input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--teal)}
 .prep small{display:block;color:var(--muted);font-size:13px}
 footer{text-align:center;padding:100px 5% 40px;border-top:1px solid var(--line)}
 footer h2{font-size:clamp(36px,6vw,80px)}
@@ -152,7 +153,8 @@ footer h2{font-size:clamp(36px,6vw,80px)}
 @media(max-width:960px){.stats{grid-template-columns:1fr 1fr}.money{grid-template-columns:1fr}.hotels{grid-template-columns:1fr 1fr}.food{grid-template-columns:1fr 1fr}.prep{grid-template-columns:1fr 1fr}
 .day,.day:nth-child(even){grid-template-columns:1fr}.day:nth-child(even) .pics{order:0}.pics{min-height:300px}
 .leg{grid-template-columns:1fr 40px 1fr}.leg>.when{grid-column:1/-1}.leg>.dur{grid-column:1/-1}}
-@media(max-width:600px){section{padding:60px 5%}.hotels,.prep{grid-template-columns:1fr}.leg .t{font-size:22px}.day .txt{padding:22px}.cash{grid-template-columns:1fr}.pay .row{grid-template-columns:1fr auto}.pay .row .when{grid-column:1/-1}}
+nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+@media(max-width:600px){.route-map{min-width:680px}.stat{padding:16px}.stat b{font-size:22px}.hero h1{font-size:10.6vw}.btn.ghost{margin:10px 0 0}section{padding:60px 5%}.hotels,.prep{grid-template-columns:1fr}.leg .t{font-size:22px}.day .txt{padding:22px}.cash{grid-template-columns:1fr}.pay .row{grid-template-columns:1fr auto}.pay .row .when{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -209,7 +211,7 @@ footer h2{font-size:clamp(36px,6vw,80px)}
 <section id="route">
 <div class="kicker">02 / Маршрут</div>
 <h2>Четыре прямых рейса<br>и ночь в Шанхае</h2>
-<svg class="route-map" viewBox="0 0 960 270" role="img" aria-label="Москва — Шанхай — Манила — Шанхай — Москва">
+<div class="mapwrap"><svg class="route-map" viewBox="0 0 960 270" role="img" aria-label="Москва — Шанхай — Манила — Шанхай — Москва">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#d4b483"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9a9ca3"/></marker></defs>
 <g fill="none" stroke-width="3">
 <path d="M110 130 C 280 40, 420 40, 470 105" stroke="#d4b483" marker-end="url(#ar)"/>
@@ -225,7 +227,7 @@ footer h2{font-size:clamp(36px,6vw,80px)}
 <text x="610" y="92" font-size="14" fill="#d4b483">21.01 · 3 ч 45 мин</text>
 <text x="560" y="236" font-size="14" fill="#9a9ca3">26.01 · 3 ч 40 мин</text>
 <text x="230" y="242" font-size="14" fill="#9a9ca3">27.01 · 10 ч 15 мин</text>
-</g></svg>
+</g></svg></div>
 
 <div class="sumline"><span>Все перелёты на одного</span><b>85 738 ₽</b><span class="muted">2 билета туда-обратно · багаж включён</span></div>
 
